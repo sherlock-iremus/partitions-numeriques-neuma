@@ -1,0 +1,599 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     meiversion="2013">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title label="movement">2e partie, p.128</title>
+         </titleStmt>
+         <pubStmt/>
+         <sourceDesc>
+            <source>
+               <titleStmt>
+                  <title label="movement">2e partie, p.128</title>
+               </titleStmt>
+               <pubStmt>
+                  <availability>
+                     <useRestrict>©</useRestrict>
+                  </availability>
+               </pubStmt>
+               <notesStmt>
+                  <annot>Source MusicXML file created using Finale 2010 for Windows and Dolet Light for Finale 2010 on <date>2014-06-18</date>.</annot>
+               </notesStmt>
+            </source>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <normalization>
+               <p>Calculation of @tstamp and @tstamp2 values on control events, such as dir, dynam,
+              hairpin, etc., includes MusicXML offset values.</p>
+               <p>The parameters for musicxml2mei.xsl were set as follows: <list>
+                     <li>accidStyle: "attr", </li>
+                     <li>articStyle: "elem", </li>
+                     <li>formeWork: "strip", </li>
+                     <li>generateMIDI: "false", </li>
+                     <li>keepAttributes: "false", </li>
+                     <li>keepRights: "false", </li>
+                     <li>labelStyle: "attr", </li>
+                     <li>layout: "strip", </li>
+                     <li>tieStyle: "attr"</li>
+                  </list>
+               </p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <revisionDesc>
+         <change n="1">
+            <respStmt/>
+            <changeDesc>
+               <p>Transcoded from a MusicXML version 2.0 file using an XSLT stylesheet (musicxml2mei v. 3.0).</p>
+            </changeDesc>
+            <date>2015-08-28</date>
+         </change>
+      </revisionDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="4" meter.unit="4" meter.sym="common" key.sig="4f" key.mode="major">
+                  <staffGrp>
+                     <staffGrp xml:id="P1" symbol="brace" label="Piano">
+                        <staffDef n="1" lines="5" clef.line="2" clef.shape="G"/>
+                        <staffDef n="2" lines="5" clef.line="4" clef.shape="F"/>
+                     </staffGrp>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1" xml:id="d1e102">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e139" pname="f" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e164" pname="a" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                              <note xml:id="d1e189" pname="g" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e214" pname="f" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e239" pname="a" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                              <note xml:id="d1e264" pname="c" oct="5" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e289" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e314" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e340" pname="c" oct="6" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e365" pname="f" oct="6" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e390" pname="b" accid="n" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e415" pname="c" oct="6" dur="8" stem.dir="down"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord xml:id="d31e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e443" pname="f" oct="3"/>
+                              <note xml:id="d1e459" pname="a" oct="3" accid.ges="f"/>
+                           </chord>
+                           <rest xml:id="d1e478" dur="4"/>
+                           <rest xml:id="d1e488" dur="4"/>
+                           <chord xml:id="d41e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e498" pname="f" oct="3"/>
+                              <note xml:id="d1e514" pname="a" oct="3" accid.ges="f"/>
+                              <note xml:id="d1e534" pname="c" oct="4"/>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tempo tstamp="1" staff="1"/>
+                     <tupletSpan tstamp="1" startid="#d1e139" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+1.6667"
+                                 endid="#d1e189"
+                                 staff="1"/>
+                     <tupletSpan tstamp="2" startid="#d1e214" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e264"
+                                 staff="1"/>
+                     <tupletSpan tstamp="3" startid="#d1e289" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+3.6667"
+                                 endid="#d1e340"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e365" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e415"
+                                 staff="1"/>
+                  </measure>
+                  <measure n="2" xml:id="d1e551">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e553" pname="b" accid="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e582" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e607" pname="g" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e632" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e657" pname="e" accid="n" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e682" pname="d" accid="f" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e711" pname="c" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e736" pname="d" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e761" pname="c" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e786" pname="b" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                              <note xml:id="d1e813" pname="a" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                              <note xml:id="d1e839" pname="g" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord xml:id="d100e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e867" pname="e" accid="n" oct="3"/>
+                              <note xml:id="d1e885" pname="g" oct="3"/>
+                              <note xml:id="d1e902" pname="c" oct="4"/>
+                           </chord>
+                           <rest xml:id="d1e919" dur="4"/>
+                           <rest xml:id="d1e929" dur="4"/>
+                           <chord xml:id="d111e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e939" pname="e" oct="3" accid.ges="n"/>
+                              <note xml:id="d1e955" pname="g" oct="3"/>
+                              <note xml:id="d1e972" pname="c" oct="4"/>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tupletSpan tstamp="1" startid="#d1e553" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+1.6667"
+                                 endid="#d1e607"
+                                 staff="1"/>
+                     <tupletSpan tstamp="2" startid="#d1e632" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e682"
+                                 staff="1"/>
+                     <tupletSpan tstamp="3" startid="#d1e711" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+3.6667"
+                                 endid="#d1e761"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e786" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e839"
+                                 staff="1"/>
+                  </measure>
+                  <measure n="3" xml:id="d1e989">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e991" pname="a" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                              <note xml:id="d1e1018" pname="f" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1041" pname="a" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1068" pname="b" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                              <note xml:id="d1e1095" pname="g" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1118" pname="b" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1145" pname="c" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1170" pname="a" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e1195" pname="c" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1220" pname="d" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e1247" pname="b" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e1273" pname="d" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <note xml:id="d1e1303" pname="f" oct="3" dur="1"/>
+                        </layer>
+                     </staff>
+                     <tupletSpan tstamp="1" startid="#d1e991" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+1.6667"
+                                 endid="#d1e1041"
+                                 staff="1"/>
+                     <tupletSpan tstamp="2" startid="#d1e1068" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e1118"
+                                 staff="1"/>
+                     <tupletSpan tstamp="3" startid="#d1e1145" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+3.6667"
+                                 endid="#d1e1195"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e1220" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e1273"
+                                 staff="1"/>
+                  </measure>
+                  <sb/>
+                  <measure n="4" xml:id="d1e1317">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e1323" pname="e" accid="n" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1350" pname="c" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1373" pname="e" oct="5" dur="8" stem.dir="down" accid.ges="n"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1398" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1423" pname="d" accid="n" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1448" pname="f" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1473" pname="g" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1498" pname="e" oct="5" dur="8" stem.dir="down" accid.ges="n"/>
+                              <note xml:id="d1e1521" pname="g" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1546" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e1574" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1597" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <note xml:id="d1e1627" pname="c" oct="4" dur="1"/>
+                        </layer>
+                     </staff>
+                     <tupletSpan tstamp="1" startid="#d1e1323" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+1.6667"
+                                 endid="#d1e1373"
+                                 staff="1"/>
+                     <tupletSpan tstamp="2" startid="#d1e1398" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e1448"
+                                 staff="1"/>
+                     <tupletSpan tstamp="3" startid="#d1e1473" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+3.6667"
+                                 endid="#d1e1521"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e1546" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e1597"
+                                 staff="1"/>
+                  </measure>
+                  <measure n="5" xml:id="d1e1642">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e1644" pname="b" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e1671" pname="g" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1694" pname="b" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1721" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e1748" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1771" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1798" pname="b" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e1825" pname="g" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1848" pname="b" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1875" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e1902" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1926" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <note xml:id="d1e1956" pname="c" oct="4" dur="2" stem.dir="down"/>
+                           <note xml:id="d1e1972" pname="c" oct="4" dur="2" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                     <tupletSpan tstamp="1" startid="#d1e1644" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+1.6667"
+                                 endid="#d1e1694"
+                                 staff="1"/>
+                     <tupletSpan tstamp="2" startid="#d1e1721" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e1771"
+                                 staff="1"/>
+                     <tupletSpan tstamp="3" startid="#d1e1798" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+3.6667"
+                                 endid="#d1e1848"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e1875" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e1926"
+                                 staff="1"/>
+                  </measure>
+                  <measure n="6" xml:id="d1e1988">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e1990" pname="b" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e2017" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e2042" pname="g" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e2067" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2092" pname="e" accid="n" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2117" pname="d" accid="f" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e2146" pname="c" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2171" pname="g" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2194" pname="e" oct="5" dur="8" stem.dir="down" accid.ges="n"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e2219" pname="c" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2244" pname="d" accid="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2272" pname="b" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <note xml:id="d1e2302" pname="c" oct="4" dur="4" stem.dir="down"/>
+                           <rest xml:id="d1e2318" dur="4"/>
+                           <rest xml:id="d1e2328" dur="2"/>
+                        </layer>
+                     </staff>
+                     <tupletSpan tstamp="1" startid="#d1e1990" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+1.6667"
+                                 endid="#d1e2042"
+                                 staff="1"/>
+                     <tupletSpan tstamp="2" startid="#d1e2067" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e2117"
+                                 staff="1"/>
+                     <tupletSpan tstamp="3" startid="#d1e2146" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+3.6667"
+                                 endid="#d1e2194"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e2219" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e2272"
+                                 staff="1"/>
+                  </measure>
+                  <sb/>
+                  <measure n="7" xml:id="d1e2338">
+                     <staff n="1">
+                        <layer n="1">
+                           <tuplet num="3" numbase="2" num.visible="false" bracket.visible="false">
+                              <rest xml:id="d1e2344" dur="8"/>
+                              <beam>
+                                 <note xml:id="d1e2361" pname="a" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="d1e2386" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              </beam>
+                           </tuplet>
+                           <beam>
+                              <note xml:id="d1e2411" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e2438" pname="e" accid="n" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2463" pname="f" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <tuplet num="3" numbase="2" num.visible="false" bracket.visible="false">
+                              <rest xml:id="d1e2488" dur="8"/>
+                              <beam>
+                                 <note xml:id="d1e2505" pname="a" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="d1e2530" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              </beam>
+                           </tuplet>
+                           <beam>
+                              <note xml:id="d1e2555" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e2583" pname="e" oct="5" dur="8" stem.dir="down" accid.ges="n"/>
+                              <note xml:id="d1e2606" pname="f" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord xml:id="d388e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e2634" pname="f" oct="3"/>
+                              <note xml:id="d1e2650" pname="f" oct="4"/>
+                           </chord>
+                           <rest xml:id="d1e2667" dur="4"/>
+                           <chord xml:id="d396e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e2677" pname="d" oct="3" accid.ges="f"/>
+                              <note xml:id="d1e2695" pname="d" oct="4" accid.ges="f"/>
+                           </chord>
+                           <rest xml:id="d1e2714" dur="4"/>
+                        </layer>
+                     </staff>
+                     <tupletSpan tstamp="2" startid="#d1e2411" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e2463"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e2555" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e2606"
+                                 staff="1"/>
+                  </measure>
+                  <measure n="8" xml:id="d1e2724">
+                     <staff n="1">
+                        <layer n="1">
+                           <tuplet num="3" numbase="2" num.visible="false" bracket.visible="false">
+                              <rest xml:id="d1e2726" dur="8"/>
+                              <beam>
+                                 <note xml:id="d1e2743" pname="a" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                                 <note xml:id="d1e2768" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              </beam>
+                           </tuplet>
+                           <beam>
+                              <note xml:id="d1e2793" pname="a" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e2820" pname="e" accid="n" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2845" pname="f" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <tuplet num="3" numbase="2" num.visible="false" bracket.visible="false">
+                              <rest xml:id="d1e2870" dur="8"/>
+                              <beam>
+                                 <note xml:id="d1e2887" pname="g" accid="f" oct="4" dur="8" stem.dir="up"/>
+                                 <note xml:id="d1e2914" pname="a" accid="n" oct="4" dur="8" stem.dir="up"/>
+                              </beam>
+                           </tuplet>
+                           <beam>
+                              <note xml:id="d1e2941" pname="c" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2966" pname="e" oct="5" dur="8" stem.dir="down" accid.ges="n"/>
+                              <note xml:id="d1e2990" pname="g" accid="f" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord xml:id="d457e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e3022" pname="c" oct="3"/>
+                              <note xml:id="d1e3038" pname="c" oct="4"/>
+                           </chord>
+                           <rest xml:id="d1e3055" dur="4"/>
+                           <chord xml:id="d465e1" dur="2" stem.dir="down">
+                              <note xml:id="d1e3065" pname="c" oct="4"/>
+                              <note xml:id="d1e3081" pname="e" oct="4" accid.ges="f"/>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tupletSpan tstamp="2" startid="#d1e2793" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e2845"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e2941" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e2990"
+                                 staff="1"/>
+                  </measure>
+                  <measure n="9" xml:id="d1e3100">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e3102" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e3127" pname="a" accid="n" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e3152" pname="b" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e3179" pname="d" oct="5" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e3206" pname="f" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e3229" pname="g" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e3254" pname="a" oct="4" dur="8" stem.dir="up" accid.ges="n"/>
+                              <note xml:id="d1e3279" pname="c" oct="5" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e3302" pname="f" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e3327" pname="g" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e3352" pname="b" oct="4" dur="8" stem.dir="up" accid.ges="f"/>
+                              <note xml:id="d1e3378" pname="e" accid="n" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <note xml:id="d1e3408" pname="d" oct="4" dur="4" stem.dir="down" accid.ges="f"/>
+                           <chord xml:id="d523e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e3426" pname="b" oct="2" accid.ges="f"/>
+                              <note xml:id="d1e3444" pname="b" oct="3" accid.ges="f"/>
+                           </chord>
+                           <chord xml:id="d529e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e3463" pname="c" oct="3"/>
+                              <note xml:id="d1e3479" pname="a" oct="3" accid.ges="f"/>
+                           </chord>
+                           <chord xml:id="d535e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e3498" pname="c" oct="3"/>
+                              <note xml:id="d1e3514" pname="g" oct="3"/>
+                              <note xml:id="d1e3531" pname="b" oct="3" accid.ges="f"/>
+                           </chord>
+                        </layer>
+                     </staff>
+                     <tupletSpan tstamp="1" startid="#d1e3102" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+1.6667"
+                                 endid="#d1e3152"
+                                 staff="1"/>
+                     <tupletSpan tstamp="2" startid="#d1e3179" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+2.6667"
+                                 endid="#d1e3229"
+                                 staff="1"/>
+                     <tupletSpan tstamp="3" startid="#d1e3254" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+3.6667"
+                                 endid="#d1e3302"
+                                 staff="1"/>
+                     <tupletSpan tstamp="4" startid="#d1e3327" num="3" numbase="2" num.visible="false"
+                                 bracket.visible="false"
+                                 tstamp2="0m+4.6667"
+                                 endid="#d1e3378"
+                                 staff="1"/>
+                  </measure>
+                  <sb/>
+                  <measure n="10" xml:id="d1e3550" right="end">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e3556" pname="f" oct="4" dur="4" stem.dir="up"/>
+                           <space xml:id="d1e3572" dur="4"/>
+                           <space xml:id="d1e3579" dur="2"/>
+                        </layer>
+                     </staff>
+                     <staff n="2">
+                        <layer n="1">
+                           <chord xml:id="d588e1" dur="4" stem.dir="down">
+                              <note xml:id="d1e3589" pname="f" oct="3"/>
+                              <note xml:id="d1e3605" pname="a" oct="3" accid.ges="f"/>
+                           </chord>
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>

@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     meiversion="2013">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title label="movement">MI.171 Cur mundus militat</title>
+            <respStmt>
+               <name role="composer">Charpentier, Marc-Antoine</name>
+            </respStmt>
+         </titleStmt>
+         <pubStmt/>
+         <sourceDesc>
+            <source>
+               <titleStmt>
+                  <title label="movement">MI.171 Cur mundus militat</title>
+                  <respStmt>
+                     <name role="composer">Charpentier, Marc-Antoine</name>
+                  </respStmt>
+               </titleStmt>
+               <pubStmt/>
+               <notesStmt>
+                  <annot>Source MusicXML file created using Finale 2011 for Macintosh and Dolet Light for Finale 2011 on <date>2012-02-07</date>.</annot>
+               </notesStmt>
+            </source>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <normalization>
+               <p>Calculation of @tstamp and @tstamp2 values on control events, such as dir, dynam,
+              hairpin, etc., includes MusicXML offset values.</p>
+               <p>The parameters for musicxml2mei.xsl were set as follows: <list>
+                     <li>accidStyle: "attr", </li>
+                     <li>articStyle: "elem", </li>
+                     <li>formeWork: "strip", </li>
+                     <li>generateMIDI: "false", </li>
+                     <li>keepAttributes: "false", </li>
+                     <li>keepRights: "false", </li>
+                     <li>labelStyle: "attr", </li>
+                     <li>layout: "strip", </li>
+                     <li>tieStyle: "attr"</li>
+                  </list>
+               </p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <revisionDesc>
+         <change n="1">
+            <respStmt/>
+            <changeDesc>
+               <p>Transcoded from a MusicXML version 2.0 file using an XSLT stylesheet (musicxml2mei v. 3.0).</p>
+            </changeDesc>
+            <date>2015-06-10</date>
+         </change>
+      </revisionDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="3" meter.unit="4" key.sig="1f" key.mode="major">
+                  <staffGrp>
+                     <staffDef n="1" xml:id="P1" label="MusicXML Part" lines="5" clef.line="2" clef.shape="G"
+                               clef.dis="8"
+                               clef.dis.place="below"/>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1" xml:id="d1e91">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e120" pname="b" oct="3" dur="4" stem.dir="down" accid.ges="f">
+                              <verse n="1">
+                                 <syl>Cur</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e141" pname="d" oct="4" dur="4" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">mun</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e160" pname="f" oct="4" dur="4" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="t">dus</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                     <tempo tstamp="1" staff="1"/>
+                  </measure>
+                  <measure n="2" xml:id="d1e179">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e181" pname="d" oct="4" dur="4" dots="1" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">mi</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e201" pname="c" oct="4" dur="8" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">li</syl>
+                              </verse>
+                           </note>
+                           <beam>
+                              <note xml:id="d1e220" pname="b" oct="3" dur="8" stem.dir="down" accid.ges="f">
+                                 <verse n="1">
+                                    <syl wordpos="t" con="u" halign="left">tat</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="d1e244" pname="c" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="3.5" startid="#d1e244" curvedir="above" tstamp2="1m+1" endid="#d1e264"
+                           staff="1"/>
+                  </measure>
+                  <measure n="3" xml:id="d1e262">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e264" pname="d" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e282" pname="e" accid="f" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e302" pname="f" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e318" pname="e" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                              <note xml:id="d1e336" pname="d" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e352" pname="e" oct="4" dur="8" stem.dir="down" accid.ges="f"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="3.5" startid="#d1e352" curvedir="above" tstamp2="1m+1" endid="#d1e374"
+                           staff="1"/>
+                  </measure>
+                  <measure n="4" xml:id="d1e372">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e374" pname="f" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e390" pname="f" oct="4" dur="4" stem.dir="down">
+                              <verse n="1">
+                                 <syl>sub</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e409" pname="f" oct="4" dur="4" tie="i" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">va</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="5" xml:id="d1e431">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e433" pname="f" oct="4" dur="8" tie="t" stem.dir="down"/>
+                              <note xml:id="d1e452" pname="g" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e468" pname="f" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e484" pname="d" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e500" pname="e" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e516" pname="f" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="3.5" startid="#d1e516" curvedir="above" tstamp2="1m+1" endid="#d1e536"
+                           staff="1"/>
+                  </measure>
+                  <measure n="6" xml:id="d1e534">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e536" pname="g" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e552" pname="g" oct="4" dur="4" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="t">na</syl>
+                              </verse>
+                           </note>
+                           <rest xml:id="d1e571" dur="4"/>
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>

@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     meiversion="2013">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title label="movement">[Timebunt gentes. MH 497]</title>
+            <respStmt>
+               <name role="composer">Haydn, Michael</name>
+            </respStmt>
+         </titleStmt>
+         <pubStmt/>
+         <sourceDesc>
+            <source>
+               <titleStmt>
+                  <title label="movement">[Timebunt gentes. MH 497]</title>
+                  <respStmt>
+                     <name role="composer">Haydn, Michael</name>
+                  </respStmt>
+               </titleStmt>
+               <pubStmt/>
+               <notesStmt>
+                  <annot>Source MusicXML file created using Finale 2010 for Windows and Dolet Light for Finale 2010 on <date>2011-10-06</date>.</annot>
+               </notesStmt>
+            </source>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <normalization>
+               <p>Calculation of @tstamp and @tstamp2 values on control events, such as dir, dynam,
+              hairpin, etc., includes MusicXML offset values.</p>
+               <p>The parameters for musicxml2mei.xsl were set as follows: <list>
+                     <li>accidStyle: "attr", </li>
+                     <li>articStyle: "elem", </li>
+                     <li>formeWork: "strip", </li>
+                     <li>generateMIDI: "false", </li>
+                     <li>keepAttributes: "false", </li>
+                     <li>keepRights: "false", </li>
+                     <li>labelStyle: "attr", </li>
+                     <li>layout: "strip", </li>
+                     <li>tieStyle: "attr"</li>
+                  </list>
+               </p>
+            </normalization>
+         </editorialDecl>
+         <!--Sampling declaration may be necessary.--></encodingDesc>
+      <revisionDesc>
+         <change n="1">
+            <respStmt/>
+            <changeDesc>
+               <p>Transcoded from a MusicXML version 2.0 file using an XSLT stylesheet (musicxml2mei v. 3.0).</p>
+            </changeDesc>
+            <date>2016-05-13</date>
+         </change>
+      </revisionDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="6" meter.unit="8" key.sig="4s" key.mode="major">
+                  <staffGrp>
+                     <staffDef n="1" xml:id="P1" label="MusicXML Part" lines="5" clef.line="1" clef.shape="C"/>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1" xml:id="d1e100">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e132" dur="1"/>
+                        </layer>
+                     </staff>
+                     <dir tstamp="1" place="above" staff="1" label="words">Allegro molto</dir>
+                     <tempo tstamp="1" staff="1"/>
+                  </measure>
+                  <measure n="2" xml:id="d1e140">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e142" pname="e" oct="4" dur="8" stem.dir="up">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">Ti</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e161" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">me</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e182" pname="g" oct="4" dur="8" stem.dir="down" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="t">bunt</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e203" pname="a" oct="4" dur="4" dots="1" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">gen</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="3" xml:id="d1e223">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e225" pname="g" oct="4" dur="4" stem.dir="down" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="t">tes</syl>
+                              </verse>
+                           </note>
+                           <rest xml:id="d1e246" dur="8"/>
+                           <rest xml:id="d1e254" dur="4"/>
+                           <rest xml:id="d1e262" dur="8"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="4" xml:id="d1e270">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e272" pname="b" oct="4" dur="8" stem.dir="down">
+                                 <verse n="1">
+                                    <syl wordpos="i" con="d">no</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="d1e293" pname="a" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                           <note xml:id="d1e309" pname="g" oct="4" dur="8" stem.dir="down" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="t">men</syl>
+                              </verse>
+                           </note>
+                           <beam>
+                              <note xml:id="d1e330" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s">
+                                 <verse n="1">
+                                    <syl wordpos="i" con="d">tu</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="d1e353" pname="e" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <note xml:id="d1e369" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="t">um</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="5" xml:id="d1e391">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e393" pname="c" oct="5" dur="16" stem.dir="down" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">Do</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e414" pname="b" oct="4" dur="16" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">mi</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e433" pname="b" oct="4" dur="8" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="t">ne</syl>
+                              </verse>
+                           </note>
+                           <rest xml:id="d1e452" dur="8"/>
+                           <rest xml:id="d1e460" dur="8"/>
+                           <rest xml:id="d1e468" dur="8"/>
+                           <note xml:id="d1e476" pname="b" oct="4" dur="8" stem.dir="down">
+                              <verse n="1">
+                                 <syl>et</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="6" xml:id="d1e495">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e497" pname="e" oct="5" dur="4" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">om</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e516" pname="e" oct="5" dur="8" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="t">nes</syl>
+                              </verse>
+                           </note>
+                           <beam>
+                              <note xml:id="d1e535" pname="e" oct="5" dur="8" stem.dir="down">
+                                 <verse n="1">
+                                    <syl wordpos="i" con="d">om</syl>
+                                 </verse>
+                              </note>
+                              <note xml:id="d1e556" pname="g" oct="4" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                           <note xml:id="d1e574" pname="g" oct="4" dur="8" stem.dir="down" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="t">nes</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>

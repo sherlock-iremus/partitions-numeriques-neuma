@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     meiversion="2013">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title label="movement">MI.939 Judica me Deus et discerne</title>
+            <respStmt>
+               <name role="composer">Valette de Montigny, Joseph</name>
+            </respStmt>
+         </titleStmt>
+         <pubStmt/>
+         <sourceDesc>
+            <source>
+               <titleStmt>
+                  <title label="movement">MI.939 Judica me Deus et discerne</title>
+                  <respStmt>
+                     <name role="composer">Valette de Montigny, Joseph</name>
+                  </respStmt>
+               </titleStmt>
+               <pubStmt/>
+               <notesStmt>
+                  <annot>Source MusicXML file created using Finale 2011 for Macintosh and Dolet Light for Finale 2011 on <date>2012-04-03</date>.</annot>
+               </notesStmt>
+            </source>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <normalization>
+               <p>Calculation of @tstamp and @tstamp2 values on control events, such as dir, dynam,
+              hairpin, etc., includes MusicXML offset values.</p>
+               <p>The parameters for musicxml2mei.xsl were set as follows: <list>
+                     <li>accidStyle: "attr", </li>
+                     <li>articStyle: "elem", </li>
+                     <li>formeWork: "strip", </li>
+                     <li>generateMIDI: "false", </li>
+                     <li>keepAttributes: "false", </li>
+                     <li>keepRights: "false", </li>
+                     <li>labelStyle: "attr", </li>
+                     <li>layout: "strip", </li>
+                     <li>tieStyle: "attr"</li>
+                  </list>
+               </p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <revisionDesc>
+         <change n="1">
+            <respStmt/>
+            <changeDesc>
+               <p>Transcoded from a MusicXML version 2.0 file using an XSLT stylesheet (musicxml2mei v. 3.0).</p>
+            </changeDesc>
+            <date>2015-06-10</date>
+         </change>
+      </revisionDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="2" meter.unit="2" meter.sym="cut" key.sig="1s" key.mode="minor">
+                  <staffGrp>
+                     <staffDef n="1" xml:id="P1" label="MusicXML Part" lines="5" clef.line="2" clef.shape="G"/>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1" xml:id="d1e79">
+                     <staff n="1">
+                        <layer n="1">
+                           <rest xml:id="d1e110" dur="2"/>
+                           <note xml:id="d1e118" pname="g" oct="4" dur="2" stem.dir="up"/>
+                        </layer>
+                     </staff>
+                     <dir tstamp="1" place="above" staff="1" label="words">Affettuosissimo</dir>
+                     <tempo tstamp="1" staff="1"/>
+                     <slur tstamp="2" startid="#d1e118" curvedir="below" tstamp2="1m+1" endid="#d1e136"
+                           staff="1"/>
+                  </measure>
+                  <measure n="2" xml:id="d1e134">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e136" pname="g" oct="4" dur="4" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e152" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e173" pname="e" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <note xml:id="d1e189" pname="c" oct="5" dur="2" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                     <mordent tstamp="1.5" staff="1" startid="#d1e152" place="below" form="inv"/>
+                     <slur tstamp="2" startid="#d1e189" curvedir="above" tstamp2="1m+1" endid="#d1e207"
+                           staff="1"/>
+                  </measure>
+                  <measure n="3" xml:id="d1e205">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e207" pname="c" oct="5" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e223" pname="b" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e237" pname="b" oct="4" dur="2" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                     <slur tstamp="2" startid="#d1e237" curvedir="above" tstamp2="1m+1" endid="#d1e255"
+                           staff="1"/>
+                  </measure>
+                  <measure n="4" xml:id="d1e253">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e255" pname="b" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e273" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e291" pname="g" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e307" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <note xml:id="d1e325" pname="a" oct="4" dur="2" stem.dir="up"/>
+                        </layer>
+                     </staff>
+                     <slur tstamp="1.25" startid="#d1e273" curvedir="below" tstamp2="0m+1.75"
+                           endid="#d1e307"
+                           staff="1"/>
+                  </measure>
+                  <measure n="5" xml:id="d1e339">
+                     <staff n="1">
+                        <layer n="1">
+                           <multiRest xml:id="d1e345" n="22"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="6" xml:id="d1e351">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e353" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="7" xml:id="d1e359">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e361" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="8" xml:id="d1e368">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e370" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="9" xml:id="d1e376">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e378" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="10" xml:id="d1e384">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e386" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="11" xml:id="d1e392">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e394" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="12" xml:id="d1e400">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e402" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="13" xml:id="d1e408">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e410" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="14" xml:id="d1e416">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e418" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="15" xml:id="d1e424">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e426" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="16" xml:id="d1e432">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e434" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="17" xml:id="d1e440">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e442" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="18" xml:id="d1e448">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e450" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="19" xml:id="d1e457">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e459" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="20" xml:id="d1e465">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e467" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="21" xml:id="d1e473">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e475" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="22" xml:id="d1e481">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e483" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="23" xml:id="d1e489">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e491" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="24" xml:id="d1e497">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e499" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="25" xml:id="d1e505">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e507" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="26" xml:id="d1e513">
+                     <staff n="1">
+                        <layer n="1">
+                           <mRest xml:id="d1e515" dur="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <staffDef n="1" clef.line="4" clef.shape="F"/>
+                  <measure n="27" xml:id="d1e521">
+                     <staff n="1">
+                        <layer n="1">
+                           <rest xml:id="d1e529" dur="2"/>
+                           <note xml:id="d1e537" pname="g" oct="3" dur="2" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">Ju</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                     <slur tstamp="2" startid="#d1e537" curvedir="above" tstamp2="1m+1" endid="#d1e564"
+                           staff="1"/>
+                  </measure>
+                  <sb/>
+                  <measure n="28" xml:id="d1e558">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e564" pname="g" oct="3" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e580" pname="f" oct="3" dur="8" stem.dir="down" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">di</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e601" pname="e" oct="3" dur="8" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="t">ca</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e620" pname="c" oct="4" dur="2" stem.dir="down">
+                              <verse n="1">
+                                 <syl con="u" halign="left">me,</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                     <slur tstamp="2" startid="#d1e620" curvedir="above" tstamp2="1m+1.75" endid="#d1e662"
+                           staff="1"/>
+                     <slur tstamp="2" startid="#d1e620" curvedir="above" tstamp2="1m+1" endid="#d1e645"
+                           staff="1"/>
+                  </measure>
+                  <measure n="29" xml:id="d1e643">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e645" pname="c" oct="4" dur="4" dots="1" stem.dir="down"/>
+                           <note xml:id="d1e662" pname="b" oct="3" dur="8" stem.dir="down"/>
+                           <note xml:id="d1e678" pname="b" oct="3" dur="2" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">De</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                     <slur tstamp="2" startid="#d1e678" curvedir="above" tstamp2="1m+1" endid="#d1e703"
+                           staff="1"/>
+                     <slur tstamp="2" startid="#d1e678" curvedir="above" tstamp2="1m+1.5" endid="#d1e719"
+                           staff="1"/>
+                  </measure>
+                  <measure n="30" xml:id="d1e701">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e703" pname="b" oct="3" dur="4" stem.dir="down"/>
+                           <beam>
+                              <note xml:id="d1e719" pname="c" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e738" pname="g" oct="3" dur="8" stem.dir="down"/>
+                           </beam>
+                           <note xml:id="d1e754" pname="a" oct="3" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e770" pname="a" oct="3" dur="4" stem.dir="down">
+                              <verse n="1">
+                                 <syl wordpos="t">us,</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                     <slur tstamp="1.5" startid="#d1e719" curvedir="above" tstamp2="0m+2" endid="#d1e754"
+                           staff="1"/>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     meiversion="2013">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title label="movement">. Extrait</title>
+            <respStmt>
+               <name role="composer">Haydn, Joseph</name>
+            </respStmt>
+         </titleStmt>
+         <pubStmt/>
+         <sourceDesc>
+            <source>
+               <titleStmt>
+                  <title label="movement">. Extrait</title>
+                  <respStmt>
+                     <name role="composer">Haydn, Joseph</name>
+                  </respStmt>
+               </titleStmt>
+               <pubStmt/>
+               <langUsage>
+                  <language xml:id="fr"/>
+               </langUsage>
+               <notesStmt>
+                  <annot>Source MusicXML file created using Finale 2010 for Windows and Dolet Light for Finale 2010 on <date>2011-07-11</date>.</annot>
+               </notesStmt>
+            </source>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <normalization>
+               <p>Calculation of @tstamp and @tstamp2 values on control events, such as dir, dynam,
+              hairpin, etc., includes MusicXML offset values.</p>
+               <p>The parameters for musicxml2mei.xsl were set as follows: <list>
+                     <li>accidStyle: "attr", </li>
+                     <li>articStyle: "elem", </li>
+                     <li>formeWork: "strip", </li>
+                     <li>generateMIDI: "false", </li>
+                     <li>keepAttributes: "false", </li>
+                     <li>keepRights: "false", </li>
+                     <li>labelStyle: "attr", </li>
+                     <li>layout: "strip", </li>
+                     <li>tieStyle: "attr"</li>
+                  </list>
+               </p>
+            </normalization>
+         </editorialDecl>
+         <!--Sampling declaration may be necessary.--></encodingDesc>
+      <revisionDesc>
+         <change n="1">
+            <respStmt/>
+            <changeDesc>
+               <p>Transcoded from a MusicXML version 2.0 file using an XSLT stylesheet (musicxml2mei v. 3.0).</p>
+            </changeDesc>
+            <date>2016-05-13</date>
+         </change>
+      </revisionDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="2" meter.unit="2" meter.sym="cut" key.sig="2s" key.mode="major">
+                  <staffGrp>
+                     <staffDef n="1" xml:id="P1" label="MusicXML Part" lines="5" clef.line="2" clef.shape="G"
+                               clef.dis="8"
+                               clef.dis.place="below"/>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1" xml:id="d1e99">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e133" pname="d" oct="3" dur="4" stem.dir="up"/>
+                           <note xml:id="d1e151" pname="d" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e165" pname="e" oct="3" dur="4" stem.dir="up"/>
+                           <note xml:id="d1e183" pname="d" oct="4" dur="4" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                     <dir label="fingering" tstamp="1" staff="1" place="below" startid="#d1e133">2</dir>
+                     <tempo tstamp="1" place="above" staff="1">Presto</tempo>
+                     <dir label="fingering" tstamp="2" staff="1" place="below" startid="#d1e165">3</dir>
+                  </measure>
+                  <measure n="2" xml:id="d1e197">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e199" pname="f" oct="3" dur="4" stem.dir="up" accid.ges="s"/>
+                           <note xml:id="d1e219" pname="d" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e233" pname="g" oct="3" dur="4" stem.dir="up"/>
+                           <note xml:id="d1e251" pname="d" oct="4" dur="4" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                     <dir label="fingering" tstamp="1" staff="1" place="below" startid="#d1e199">4</dir>
+                     <dir label="fingering" tstamp="2" staff="1" place="below" startid="#d1e233">5</dir>
+                  </measure>
+                  <measure n="3" xml:id="d1e265">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e267" pname="a" oct="3" dur="4" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e285" pname="c" oct="4" dur="8" stem.dir="down" accid.ges="s"/>
+                              <note xml:id="d1e303" pname="d" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                           <note xml:id="d1e319" pname="e" oct="4" dur="4" stem.dir="down"/>
+                           <beam>
+                              <note xml:id="d1e333" pname="e" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e349" pname="f" oct="4" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <dir label="fingering" tstamp="1" staff="1" place="below" startid="#d1e267">6</dir>
+                  </measure>
+                  <measure n="4" xml:id="d1e367">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e369" pname="g" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e383" pname="e" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e397" pname="c" oct="4" dur="4" stem.dir="down" accid.ges="s"/>
+                           <note xml:id="d1e413" pname="a" oct="3" dur="4" stem.dir="up"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="5" xml:id="d1e428">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e430" pname="d" oct="3" dur="4" stem.dir="up"/>
+                           <note xml:id="d1e448" pname="d" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e462" pname="e" oct="3" dur="4" stem.dir="up"/>
+                           <note xml:id="d1e480" pname="d" oct="4" dur="4" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                     <dir label="fingering" tstamp="1" staff="1" place="below" startid="#d1e430">2</dir>
+                     <dir label="fingering" tstamp="2" staff="1" place="below" startid="#d1e462">3</dir>
+                  </measure>
+                  <measure n="6" xml:id="d1e494">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e496" pname="f" oct="3" dur="4" stem.dir="up" accid.ges="s"/>
+                           <note xml:id="d1e516" pname="d" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e530" pname="g" oct="3" dur="4" stem.dir="up"/>
+                           <note xml:id="d1e548" pname="d" oct="4" dur="4" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                     <dir label="fingering" tstamp="1" staff="1" place="below" startid="#d1e496">4</dir>
+                     <dir label="fingering" tstamp="2" staff="1" place="below" startid="#d1e530">5</dir>
+                  </measure>
+                  <measure n="7" xml:id="d1e562">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e564" pname="a" oct="3" dur="4" stem.dir="up"/>
+                        </layer>
+                     </staff>
+                     <dir label="fingering" tstamp="1" staff="1" place="below" startid="#d1e564">6</dir>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>

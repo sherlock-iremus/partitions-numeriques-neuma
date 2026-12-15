@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     meiversion="2013">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title/>
+         </titleStmt>
+         <pubStmt/>
+         <sourceDesc>
+            <source>
+               <titleStmt>
+                  <title/>
+               </titleStmt>
+               <pubStmt/>
+            </source>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <normalization>
+               <p>Calculation of @tstamp and @tstamp2 values on control events, such as dir, dynam,
+              hairpin, etc., includes MusicXML offset values.</p>
+               <p>The parameters for musicxml2mei.xsl were set as follows: <list>
+                     <li>accidStyle: "attr", </li>
+                     <li>articStyle: "elem", </li>
+                     <li>formeWork: "strip", </li>
+                     <li>generateMIDI: "false", </li>
+                     <li>keepAttributes: "false", </li>
+                     <li>keepRights: "false", </li>
+                     <li>labelStyle: "attr", </li>
+                     <li>layout: "strip", </li>
+                     <li>tieStyle: "attr"</li>
+                  </list>
+               </p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <revisionDesc>
+         <change n="1">
+            <respStmt/>
+            <changeDesc>
+               <p>Transcoded from a MusicXML file using an XSLT stylesheet (musicxml2mei v. 3.0).</p>
+            </changeDesc>
+            <date>2016-05-11</date>
+         </change>
+      </revisionDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="2" meter.unit="2" meter.sym="cut" key.sig="0" key.mode="major">
+                  <staffGrp>
+                     <staffDef n="1" xml:id="P1" label="MusicXML Part" lines="5" clef.line="1" clef.shape="C"/>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="1" xml:id="d1e6">
+                     <staff n="1">
+                        <layer n="1">
+                           <rest xml:id="d1e26" dur="2"/>
+                           <note xml:id="d1e30" pname="f" oct="4">
+                              <verse n="1">
+                                 <syl>Dieu</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="2" xml:id="d1e43">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e45" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl>qui</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e58" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl>du</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="3" xml:id="d1e71">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e73" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl>haut</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e86" pname="d" oct="5">
+                              <verse n="1">
+                                 <syl>des</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="4" xml:id="d1e99">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e101" pname="c" accid="s" oct="5">
+                              <verse n="1">
+                                 <syl>Cieux</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e118" pname="d" oct="5">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">con</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="5" xml:id="d1e131">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e133" pname="d" oct="5">
+                              <verse n="1">
+                                 <syl wordpos="t">nois</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e146" pname="b" oct="4">
+                              <verse n="1">
+                                 <syl>ce</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="6" xml:id="d1e159">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e161" pname="b" oct="4">
+                              <verse n="1">
+                                 <syl>que</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e174" pname="c" oct="5">
+                              <verse n="1">
+                                 <syl>je</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="7" xml:id="d1e187">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e189" pname="b" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">souf</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="8" xml:id="d1e202">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e204" pname="g" accid="s" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">fre,</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="9" xml:id="d1e221">
+                     <staff n="1">
+                        <layer n="1">
+                           <rest xml:id="d1e223" dur="2"/>
+                           <note xml:id="d1e227" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl>Qui</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="10" xml:id="d1e240">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e242" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl>vois</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e255" pname="c" oct="5">
+                              <verse n="1">
+                                 <syl>que</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="11" xml:id="d1e269">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e271" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl>je</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e284" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl>suis</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="12" xml:id="d1e297">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e299" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl>prest</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e312" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl>de</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="13" xml:id="d1e325">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e327" pname="d" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">tom</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e340" pname="c" accid="s" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">ber</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="14" xml:id="d1e357">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e359" pname="d" oct="4">
+                              <verse n="1">
+                                 <syl>dans</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e372" pname="e" oct="4">
+                              <verse n="1">
+                                 <syl>un</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="15" xml:id="d1e385">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e387" pname="f" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">gouf</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="16" xml:id="d1e400">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e402" pname="e" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">fre</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e415" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl>De</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="17" xml:id="d1e428">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e430" pname="f" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">hon</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e443" pname="b" accid="f" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">te et</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="18" xml:id="d1e460">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e462" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl>de</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e475" pname="f" oct="4">
+                              <verse n="1">
+                                 <syl>mal -</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="19" xml:id="d1e488">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e490" pname="f" oct="4">
+                              <verse n="1">
+                                 <syl>heurs,</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="20" xml:id="d1e503">
+                     <staff n="1">
+                        <layer n="1">
+                           <rest xml:id="d1e505" dur="2"/>
+                           <note xml:id="d1e509" pname="f" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">En</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="21" xml:id="d1e522">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e524" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">tends</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e537" pname="c" oct="5">
+                              <verse n="1">
+                                 <syl>les</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="22" xml:id="d1e551">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e553" pname="c" oct="5">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">tris</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e566" pname="b" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">tes</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e579" pname="c" oct="5">
+                              <verse n="1">
+                                 <syl>cris</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e592" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl>que</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e605" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">m'ar</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e618" pname="b" accid="f" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">ra</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e635" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">che</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e648" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl>la</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e661" pname="f" accid="s" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">crain</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e678" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">te,</syl>
+                              </verse>
+                           </note>
+                           <rest xml:id="d1e691" dur="2"/>
+                           <note xml:id="d1e696" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl>Et</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e709" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl>ne</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e722" pname="e" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">re</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e735" pname="f" oct="4" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">jet</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e748" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">te</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e761" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl>pas</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e774" pname="c" oct="5">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">u</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e787" pname="b" oct="4" accid.ges="f">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">ne a</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e800" pname="c" accid="s" oct="5">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">mou</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e817" pname="d" oct="5">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">reu</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e830" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">se</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e844" pname="f" oct="4" accid.ges="s">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">plain</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e857" pname="e" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">te,</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e870" pname="a" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="i" con="d">Qu'ac</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e883" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">com</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e896" pname="g" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d">pa</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="37" xml:id="d1e909">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e911" pname="f" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="m" con="d"/>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e923" pname="e" oct="4">
+                              <verse n="1">
+                                 <syl wordpos="t">gnent</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="38" xml:id="d1e936" right="end">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e938" pname="d" oct="4">
+                              <verse n="1">
+                                 <syl>mes</syl>
+                              </verse>
+                           </note>
+                           <note xml:id="d1e951" pname="d" oct="4">
+                              <verse n="1">
+                                 <syl>pleurs.</syl>
+                              </verse>
+                           </note>
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>

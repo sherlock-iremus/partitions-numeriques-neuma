@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://music-encoding.googlecode.com/svn/tags/MEI2013_v2.1.0/schemata/mei-all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<mei xmlns="http://www.music-encoding.org/ns/mei"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     meiversion="2013">
+   <meiHead>
+      <fileDesc>
+         <titleStmt>
+            <title/>
+         </titleStmt>
+         <pubStmt/>
+         <sourceDesc>
+            <source>
+               <titleStmt>
+                  <title/>
+               </titleStmt>
+               <pubStmt/>
+               <notesStmt>
+                  <annot>Source MusicXML file created using Finale 2011 for Macintosh and Dolet Light for Finale 2011 on <date>2012-07-09</date>.</annot>
+               </notesStmt>
+            </source>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <editorialDecl>
+            <normalization>
+               <p>Calculation of @tstamp and @tstamp2 values on control events, such as dir, dynam,
+              hairpin, etc., includes MusicXML offset values.</p>
+               <p>The parameters for musicxml2mei.xsl were set as follows: <list>
+                     <li>accidStyle: "attr", </li>
+                     <li>articStyle: "elem", </li>
+                     <li>formeWork: "strip", </li>
+                     <li>generateMIDI: "false", </li>
+                     <li>keepAttributes: "false", </li>
+                     <li>keepRights: "false", </li>
+                     <li>labelStyle: "attr", </li>
+                     <li>layout: "strip", </li>
+                     <li>tieStyle: "attr"</li>
+                  </list>
+               </p>
+            </normalization>
+         </editorialDecl>
+      </encodingDesc>
+      <revisionDesc>
+         <change n="1">
+            <respStmt/>
+            <changeDesc>
+               <p>Transcoded from a MusicXML version 2.0 file using an XSLT stylesheet (musicxml2mei v. 3.0).</p>
+            </changeDesc>
+            <date>2015-09-21</date>
+         </change>
+      </revisionDesc>
+   </meiHead>
+   <music>
+      <body>
+         <mdiv>
+            <score>
+               <scoreDef meter.count="6" meter.unit="8" key.sig="2s" key.mode="major">
+                  <staffGrp>
+                     <staffDef n="1" xml:id="P1" label="MusicXML Part" lines="5" clef.line="2" clef.shape="G"/>
+                  </staffGrp>
+               </scoreDef>
+               <section>
+                  <measure n="0" metcon="false" xml:id="d1e89">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e121" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e139" pname="e" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e155" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <tempo tstamp="1" staff="1"/>
+                  </measure>
+                  <measure n="1" xml:id="d1e173">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e175" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e191" pname="b" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e207" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e263" pname="e" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e279" pname="d" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e295" pname="e" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="4" startid="#d1e223" curvedir="below" tstamp2="0m+4" endid="#d1e242"
+                           staff="1"/>
+                  </measure>
+                  <measure n="2" xml:id="d1e311">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e313" pname="f" oct="4" dur="4" dots="1" stem.dir="up" accid.ges="s"/>
+                           <beam>
+                              <note xml:id="d1e330" pname="d" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e346" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                              <note xml:id="d1e364" pname="b" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="3" xml:id="d1e380">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e382" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e398" pname="g" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e414" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e432" pname="e" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e448" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e466" pname="g" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="4" xml:id="d1e482">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e484" pname="b" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e502" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e520" pname="f" oct="4" dur="16" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                           <rest xml:id="d1e540" dur="16"/>
+                           <beam>
+                              <note xml:id="d1e548" pname="a" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e564" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                              <note xml:id="d1e582" pname="b" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="1" startid="#d1e484" curvedir="below" tstamp2="0m+2" endid="#d1e502"
+                           staff="1"/>
+                  </measure>
+                  <measure n="5" xml:id="d1e598">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e600" pname="e" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e616" pname="b" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e632" pname="b" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e648" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e664" pname="d" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e680" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <sb/>
+                  <measure n="6" xml:id="d1e698">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e709" pname="b" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e723" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e737" pname="a" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e753" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e769" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="7" xml:id="d1e788">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e790" pname="b" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e806" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <beam>
+                                 <note xml:id="d1e824" grace="unknown" pname="g" accid="s" oct="4" dur="16" beam="i2"
+                                       stem.dir="up"/>
+                                 <note xml:id="d1e847" grace="unknown" pname="a" oct="4" dur="16" beam="t2"
+                                       stem.dir="up"/>
+                              </beam>
+                              <note xml:id="d1e864" pname="g" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e884" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e902" pname="g" accid="n" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <rest xml:id="d1e920" dur="8"/>
+                        </layer>
+                     </staff>
+                     <slur tstamp="3" startid="#d1e824" curvedir="below" tstamp2="0m+3" endid="#d1e864"
+                           staff="1"/>
+                  </measure>
+                  <measure n="8" xml:id="d1e928">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e930" pname="a" oct="4" dur="4" stem.dir="up"/>
+                           <rest xml:id="d1e944" dur="8"/>
+                           <beam>
+                              <note xml:id="d1e952" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e968" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e984" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="9" xml:id="d1e1000">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e1002" pname="g" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1018" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1034" pname="d" oct="5" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1088" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                              <note xml:id="d1e1108" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1124" pname="a" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="3" startid="#d1e1034" curvedir="above" tstamp2="0m+4" endid="#d1e1088"
+                           staff="1"/>
+                  </measure>
+                  <measure n="10" xml:id="d1e1140">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e1142" pname="d" oct="5" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e1156" pname="d" oct="5" dur="8" stem.dir="down"/>
+                           <beam>
+                              <note xml:id="d1e1170" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e1188" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e1206" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="11" xml:id="d1e1224">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e1226" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1242" pname="b" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1258" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1274" pname="d" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1290" pname="g" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1306" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <sb/>
+                  <measure n="12" xml:id="d1e1324">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e1335" pname="e" oct="4" dur="4" stem.dir="up"/>
+                           <rest xml:id="d1e1349" dur="8"/>
+                           <beam>
+                              <note xml:id="d1e1357" pname="a" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1373" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1389" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="13" xml:id="d1e1407">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e1409" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1425" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1441" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1459" pname="d" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1475" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <beam>
+                                 <note xml:id="d1e1493" grace="unknown" pname="b" oct="4" dur="16" beam="i2"
+                                       stem.dir="up"/>
+                                 <note xml:id="d1e1512" grace="unknown" pname="d" oct="5" dur="16" beam="t2"
+                                       stem.dir="up"/>
+                              </beam>
+                              <note xml:id="d1e1529" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="5" startid="#d1e1475" curvedir="above" tstamp2="0m+6" endid="#d1e1493"
+                           staff="1"/>
+                  </measure>
+                  <measure n="14" xml:id="d1e1547">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e1549" pname="b" oct="4" dur="4" stem.dir="down"/>
+                           <note xml:id="d1e1563" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e1577" pname="a" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1593" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1609" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="15" xml:id="d1e1627">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e1629" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1645" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1661" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1679" pname="d" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1695" pname="b" oct="4" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e1711" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="16" xml:id="d1e1729">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e1731" pname="a" oct="4" dur="4" stem.dir="up"/>
+                           <rest xml:id="d1e1745" dur="8"/>
+                           <beam>
+                              <note xml:id="d1e1753" pname="g" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1769" pname="b" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1785" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="17" xml:id="d1e1801">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e1803" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e1821" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1837" pname="g" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e1853" pname="e" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1869" pname="g" oct="4" dur="8" dots="1" stem.dir="up"/>
+                              <note xml:id="d1e1886" pname="f" oct="4" dur="16" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <sb/>
+                  <measure n="18" xml:id="d1e1907">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e1918" pname="d" oct="4" dur="4" stem.dir="up"/>
+                           <rest xml:id="d1e1932" dur="8"/>
+                           <beam>
+                              <note xml:id="d1e1940" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e1958" pname="e" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e1974" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="19" xml:id="d1e1992">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e1994" pname="a" oct="4" dur="4" dots="1" stem.dir="up"/>
+                           <chord xml:id="d425e1" dur="16" stem.dir="up" grace="unknown">
+                              <note xml:id="d1e2009" stem.mod="1slash" pname="d" oct="4"/>
+                              <note xml:id="d1e2022" stem.mod="1slash" pname="e" oct="4"/>
+                           </chord>
+                           <beam>
+                              <note xml:id="d1e2036" pname="d" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2052" pname="c" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e2070" pname="d" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="20" xml:id="d1e2086">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e2088" pname="f" oct="4" dur="4" dots="1" stem.dir="up" accid.ges="s"/>
+                           <rest xml:id="d1e2105" dur="4"/>
+                           <note xml:id="d1e2113" pname="a" oct="4" dur="8" stem.dir="up"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="21" xml:id="d1e2127">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e2129" pname="g" accid="s" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2149" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2165" pname="b" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e2217" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2235" pname="g" accid="n" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2253" pname="e" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="4" startid="#d1e2181" curvedir="below" tstamp2="0m+4" endid="#d1e2217"
+                           staff="1"/>
+                  </measure>
+                  <measure n="22" xml:id="d1e2269">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e2271" pname="c" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e2289" pname="d" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <note xml:id="d1e2305" pname="d" oct="5" dur="4" stem.dir="down"/>
+                           <rest xml:id="d1e2319" dur="8"/>
+                           <note xml:id="d1e2327" pname="a" oct="4" dur="8" stem.dir="up"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="23" xml:id="d1e2341">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e2343" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                              <note xml:id="d1e2361" pname="b" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                           <note xml:id="d1e2377" pname="e" oct="4" dur="4" dots="1" stem.dir="up"/>
+                           <note xml:id="d1e2392" pname="b" oct="4" dur="8" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="24" xml:id="d1e2406">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e2408" pname="d" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2424" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                           </beam>
+                           <note xml:id="d1e2442" pname="a" oct="4" dur="4" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e2456" pname="e" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2472" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <sb/>
+                  <measure n="25" xml:id="d1e2488">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e2499" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                              <note xml:id="d1e2517" pname="b" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                           <note xml:id="d1e2533" pname="e" oct="4" dur="4" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e2547" pname="d" accid="s" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2567" pname="e" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="26" xml:id="d1e2583">
+                     <staff n="1">
+                        <layer n="1">
+                           <chord xml:id="d561e1" dur="16" stem.dir="up" grace="unknown">
+                              <note xml:id="d1e2585" stem.mod="1slash" pname="d" oct="5"/>
+                              <note xml:id="d1e2600" stem.mod="1slash" pname="e" oct="5"/>
+                           </chord>
+                           <beam>
+                              <note xml:id="d1e2614" pname="d" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2632" pname="c" accid="n" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e2650" pname="b" oct="4" dur="8" stem.dir="down"/>
+                           </beam>
+                           <beam>
+                              <note xml:id="d1e2666" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <rest xml:id="d1e2682" dur="8"/>
+                              <note xml:id="d1e2690" pname="a" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="1" startid="#d1e2585" curvedir="below" tstamp2="0m+1" endid="#d1e2614"
+                           staff="1"/>
+                  </measure>
+                  <measure n="27" xml:id="d1e2706">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e2708" pname="g" oct="4" dur="8" stem.dir="up"/>
+                           <rest xml:id="d1e2724" dur="8"/>
+                           <note xml:id="d1e2732" grace="unknown" pname="g" oct="4" dur="16" stem.dir="up"/>
+                           <note xml:id="d1e2751" grace="unknown" pname="a" oct="4" dur="16" stem.dir="up"/>
+                           <note xml:id="d1e2768" pname="g" oct="4" dur="8" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e2786" pname="f" oct="4" dur="16" stem.dir="up" accid.ges="s"/>
+                              <rest xml:id="d1e2806" dur="16"/>
+                              <note xml:id="d1e2814" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                              <note xml:id="d1e2832" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <beamSpan tstamp="1" startid="#d1e2708" tstamp2="0m+3" endid="#d1e2751" staff="1"
+                               plist="#d1e2708                 #d1e2732                 #d1e2751"/>
+                     <slur tstamp="3" startid="#d1e2732" curvedir="below" tstamp2="0m+3" endid="#d1e2768"
+                           staff="1"/>
+                  </measure>
+                  <measure n="28" xml:id="d1e2850">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e2852" grace="unknown" pname="e" oct="4" dur="16" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e2888" pname="e" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2904" pname="d" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e2920" pname="e" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                           <note xml:id="d1e2936" pname="d" oct="4" dur="4" stem.dir="up"/>
+                           <note xml:id="d1e2950" pname="f" oct="4" dur="8" stem.dir="up" accid.ges="s"/>
+                        </layer>
+                     </staff>
+                  </measure>
+                  <measure n="29" xml:id="d1e2967">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e2969" grace="unknown" pname="f" oct="4" dur="16" stem.dir="up"
+                                 accid.ges="s"/>
+                           <note xml:id="d1e2986" pname="a" oct="4" dur="4" dots="1" stem.dir="up"/>
+                           <beam>
+                              <note xml:id="d1e3004" pname="a" oct="4" dur="16" stem.dir="up"/>
+                              <rest xml:id="d1e3024" dur="16"/>
+                              <note xml:id="d1e3032" pname="a" oct="4" dur="8" stem.dir="up"/>
+                              <note xml:id="d1e3048" pname="b" oct="4" dur="8" stem.dir="up"/>
+                           </beam>
+                        </layer>
+                     </staff>
+                     <slur tstamp="1" startid="#d1e2969" curvedir="below" tstamp2="0m+1" endid="#d1e2986"
+                           staff="1"/>
+                     <slur tstamp="1" startid="#d1e2986" curvedir="below" tstamp2="0m+4" endid="#d1e3004"
+                           staff="1"/>
+                  </measure>
+                  <measure n="30" xml:id="d1e3064">
+                     <staff n="1">
+                        <layer n="1">
+                           <beam>
+                              <note xml:id="d1e3066" pname="c" oct="5" dur="8" stem.dir="down" accid.ges="s"/>
+                              <note xml:id="d1e3084" pname="d" oct="5" dur="8" stem.dir="down"/>
+                              <note xml:id="d1e3100" pname="e" oct="5" dur="8" stem.dir="down"/>
+                           </beam>
+                           <note xml:id="d1e3153" grace="unknown" pname="e" oct="5" dur="32" stem.dir="up"/>
+                           <note xml:id="d1e3172" pname="d" oct="5" dur="4" dots="1" stem.dir="down"/>
+                        </layer>
+                     </staff>
+                     <!--Unterminated slur.--><!--<slur tstamp="4" tstamp.ges="12" startid="d1e3172" curvedir="above" staff="1"/>--><slur tstamp="4" startid="#d1e3172" curvedir="above" tstamp2="1m+1" endid="#d1e3192"
+                           staff="1"/>
+                  </measure>
+                  <measure n="31" xml:id="d1e3190" right="end">
+                     <staff n="1">
+                        <layer n="1">
+                           <note xml:id="d1e3192" pname="d" oct="5" dur="8" stem.dir="down"/>
+                           <rest xml:id="d1e3208" dur="8"/>
+                           <rest xml:id="d1e3216" dur="8"/>
+                           <rest xml:id="d1e3224" dur="4" dots="1"/>
+                        </layer>
+                     </staff>
+                  </measure>
+               </section>
+            </score>
+         </mdiv>
+      </body>
+   </music>
+</mei>
